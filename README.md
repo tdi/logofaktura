@@ -1,27 +1,29 @@
 # LogoFaktura
 
-A macOS app for generating and sending invoices (rachunki) to [ifirma.pl](https://www.ifirma.pl) based on patient visit data imported from CSV or XLSX files.
+<img src="docs/logo.png" alt="LogoFaktura" width="128"/>
 
-## Features
+Aplikacja macOS do generowania i wysylania rachunkow do [ifirma.pl](https://www.ifirma.pl) na podstawie danych wizyt pacjentow importowanych z plikow CSV lub XLSX.
 
-- Import patient visit data from CSV or XLSX spreadsheets
-- Match patients against ifirma.pl kontrahenci (clients)
-- Preview and select which invoices to send
-- Send rachunki directly to ifirma.pl via their API
+## Funkcje
 
-## Requirements
+- Import danych wizyt pacjentow z arkuszy CSV lub XLSX
+- Dopasowywanie pacjentow do kontrahentow w ifirma.pl
+- Podglad i wybor rachunkow do wyslania
+- Wysylanie rachunkow bezposrednio do ifirma.pl przez API
+
+## Wymagania
 
 - macOS 13+
-- An [ifirma.pl](https://www.ifirma.pl) account with API keys
+- Konto w [ifirma.pl](https://www.ifirma.pl) z kluczami API
 
-## Setup
+## Konfiguracja
 
-1. Clone the repo and open `LogoFaktura.xcodeproj` in Xcode
-2. Build and run
-3. Open **Settings** and enter your ifirma.pl username and API keys (rachunek, faktura, abonent)
+1. Sklonuj repozytorium i otworz `LogoFaktura.xcodeproj` w Xcode
+2. Zbuduj i uruchom aplikacje
+3. Otworz **Ustawienia** i wprowadz nazwe uzytkownika ifirma.pl oraz klucze API (rachunek, faktura, abonent)
 
-API keys are stored locally in UserDefaults and never leave your machine.
+Klucze API sa przechowywane lokalnie w UserDefaults i nie opuszczaja Twojego urzadzenia.
 
-## License
+## Licencja
 
-Apache License 2.0 - see [LICENSE](LICENSE)
+Apache License 2.0 - patrz [LICENSE](LICENSE)
