@@ -1,0 +1,474 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0E20A23E01F6C1F8A1D871A1 /* CSVParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = B452D7B555005E04AE3434D2 /* CSVParser.swift */; };
+		324A96DD7E681659090A745D /* Visit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18AF056B5CED0FE484815D11 /* Visit.swift */; };
+		33F1089B5CE3B3E6F1E129C5 /* Rachunek.swift in Sources */ = {isa = PBXBuildFile; fileRef = 296625DA433785ABCF9F058B /* Rachunek.swift */; };
+		39C3213FDAD870DB5E555D65 /* KontrahenciView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5160073FB63283126CE9FF56 /* KontrahenciView.swift */; };
+		4C027443EB801E28B3AA4E87 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5EC5C4839D519EBDC2516618 /* MainView.swift */; };
+		520F822AC5AAFD9C1175259B /* LogoFakturaApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85E59114F0517223A13C278B /* LogoFakturaApp.swift */; };
+		6B0E9CBE56FAA3961B6CD08C /* SwiftCSV in Frameworks */ = {isa = PBXBuildFile; productRef = D3F86AE238468B45603CE00B /* SwiftCSV */; };
+		6F6CB592EF3A91E9DA30FBB0 /* IfirmaAPIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C1C872800836CDDC66FF262 /* IfirmaAPIClient.swift */; };
+		7395BAE1E249B5D23F3EA6DA /* appicon.png in Resources */ = {isa = PBXBuildFile; fileRef = AB17B7AA0D9673B3DF1DA717 /* appicon.png */; };
+		74831356E2F90AFB6279E288 /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93CB3A6DEA386872D66A897C /* AppViewModel.swift */; };
+		7F09A3DB727F048B9FCFF17E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A7E7C310058647E28FF4C4D /* SettingsView.swift */; };
+		8189612FFDD0B147BF76ED0D /* 2s.png in Resources */ = {isa = PBXBuildFile; fileRef = 8BE0D5782D7B685C43A30A46 /* 2s.png */; };
+		9BC55E2AAF9527DBE4124F60 /* RachunekBuilder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6CC220B9513778D1F7145258 /* RachunekBuilder.swift */; };
+		B2E2C846646BE3F26DC07A4C /* AppIconLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EBC510C489162263A59D237 /* AppIconLoader.swift */; };
+		C5B746ACD90F8CD5419D92C2 /* CoreXLSX in Frameworks */ = {isa = PBXBuildFile; productRef = D7A4F7CD2C090986F8C0BAC5 /* CoreXLSX */; };
+		CAB0E354AA07C8D5D0EC5EC2 /* ExcelParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = C52EF8079B6D137696365588 /* ExcelParser.swift */; };
+		EE2FFC3BCFB25EAAEB404D8F /* PatientAddress.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CA434604C59C2F86FAF4464 /* PatientAddress.swift */; };
+		F767F03691F52420EF052B3D /* RachunkiTableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D6404650E9CD0A94A8B7FB1 /* RachunkiTableView.swift */; };
+		F87C52D61D199EE4A629B70D /* PatientChecklistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4DBCE3882177C6A087371CE /* PatientChecklistView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		18AF056B5CED0FE484815D11 /* Visit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Visit.swift; sourceTree = "<group>"; };
+		296625DA433785ABCF9F058B /* Rachunek.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Rachunek.swift; sourceTree = "<group>"; };
+		4CA434604C59C2F86FAF4464 /* PatientAddress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatientAddress.swift; sourceTree = "<group>"; };
+		4EBC510C489162263A59D237 /* AppIconLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppIconLoader.swift; sourceTree = "<group>"; };
+		5160073FB63283126CE9FF56 /* KontrahenciView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KontrahenciView.swift; sourceTree = "<group>"; };
+		5A7E7C310058647E28FF4C4D /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		5C1C872800836CDDC66FF262 /* IfirmaAPIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IfirmaAPIClient.swift; sourceTree = "<group>"; };
+		5EC5C4839D519EBDC2516618 /* MainView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
+		6CC220B9513778D1F7145258 /* RachunekBuilder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RachunekBuilder.swift; sourceTree = "<group>"; };
+		85E59114F0517223A13C278B /* LogoFakturaApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogoFakturaApp.swift; sourceTree = "<group>"; };
+		8BE0D5782D7B685C43A30A46 /* 2s.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = 2s.png; sourceTree = "<group>"; };
+		93CB3A6DEA386872D66A897C /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		9D6404650E9CD0A94A8B7FB1 /* RachunkiTableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RachunkiTableView.swift; sourceTree = "<group>"; };
+		AB17B7AA0D9673B3DF1DA717 /* appicon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = appicon.png; sourceTree = "<group>"; };
+		B452D7B555005E04AE3434D2 /* CSVParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSVParser.swift; sourceTree = "<group>"; };
+		B4DBCE3882177C6A087371CE /* PatientChecklistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatientChecklistView.swift; sourceTree = "<group>"; };
+		C52EF8079B6D137696365588 /* ExcelParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExcelParser.swift; sourceTree = "<group>"; };
+		E8905F6B0167C519C4497DBC /* LogoFaktura.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LogoFaktura.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D79D434EC1104AE345082744 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C5B746ACD90F8CD5419D92C2 /* CoreXLSX in Frameworks */,
+				6B0E9CBE56FAA3961B6CD08C /* SwiftCSV in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		36A0BF712F2046D47C68D640 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				4EBC510C489162263A59D237 /* AppIconLoader.swift */,
+				85E59114F0517223A13C278B /* LogoFakturaApp.swift */,
+				88DE615E5173EE7460B7D1B2 /* Models */,
+				C5D5785BB4CD943CD77AB3CD /* Resources */,
+				908244D8ECC1D088498E458D /* Services */,
+				D9B116FA4926C86920D26706 /* ViewModels */,
+				3F3108D9CC6A1FA4D2A3A4DA /* Views */,
+			);
+			name = Sources;
+			path = LogoFaktura/Sources;
+			sourceTree = "<group>";
+		};
+		3F3108D9CC6A1FA4D2A3A4DA /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				5160073FB63283126CE9FF56 /* KontrahenciView.swift */,
+				5EC5C4839D519EBDC2516618 /* MainView.swift */,
+				B4DBCE3882177C6A087371CE /* PatientChecklistView.swift */,
+				9D6404650E9CD0A94A8B7FB1 /* RachunkiTableView.swift */,
+				5A7E7C310058647E28FF4C4D /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		88DE615E5173EE7460B7D1B2 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				4CA434604C59C2F86FAF4464 /* PatientAddress.swift */,
+				296625DA433785ABCF9F058B /* Rachunek.swift */,
+				18AF056B5CED0FE484815D11 /* Visit.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		908244D8ECC1D088498E458D /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B452D7B555005E04AE3434D2 /* CSVParser.swift */,
+				C52EF8079B6D137696365588 /* ExcelParser.swift */,
+				5C1C872800836CDDC66FF262 /* IfirmaAPIClient.swift */,
+				6CC220B9513778D1F7145258 /* RachunekBuilder.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		B150A5A9D1ACC6AB74D2EB5E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E8905F6B0167C519C4497DBC /* LogoFaktura.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C5D5785BB4CD943CD77AB3CD /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				8BE0D5782D7B685C43A30A46 /* 2s.png */,
+				AB17B7AA0D9673B3DF1DA717 /* appicon.png */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		D9B116FA4926C86920D26706 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				93CB3A6DEA386872D66A897C /* AppViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		F321E92F105BA8AA0C0317BD = {
+			isa = PBXGroup;
+			children = (
+				36A0BF712F2046D47C68D640 /* Sources */,
+				B150A5A9D1ACC6AB74D2EB5E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F31E921F1A42C811C7FA9F4A /* LogoFaktura */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 919A4EDE3D9DEC8611CCFE2B /* Build configuration list for PBXNativeTarget "LogoFaktura" */;
+			buildPhases = (
+				1F215DD2145331E4B34FF3C3 /* Sources */,
+				1A9D6C1CEDC502295488D3AD /* Resources */,
+				D79D434EC1104AE345082744 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LogoFaktura;
+			packageProductDependencies = (
+				D7A4F7CD2C090986F8C0BAC5 /* CoreXLSX */,
+				D3F86AE238468B45603CE00B /* SwiftCSV */,
+			);
+			productName = LogoFaktura;
+			productReference = E8905F6B0167C519C4497DBC /* LogoFaktura.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		ECAEFD8872F5692A65AE6113 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					F31E921F1A42C811C7FA9F4A = {
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 3DD91848F8CF857D2C4B163F /* Build configuration list for PBXProject "LogoFaktura" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = F321E92F105BA8AA0C0317BD;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				717FBC4C9C62975E2758AB41 /* XCRemoteSwiftPackageReference "CoreXLSX" */,
+				94CA869D21D0D1A74947E97C /* XCRemoteSwiftPackageReference "SwiftCSV" */,
+			);
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F31E921F1A42C811C7FA9F4A /* LogoFaktura */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		1A9D6C1CEDC502295488D3AD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8189612FFDD0B147BF76ED0D /* 2s.png in Resources */,
+				7395BAE1E249B5D23F3EA6DA /* appicon.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1F215DD2145331E4B34FF3C3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B2E2C846646BE3F26DC07A4C /* AppIconLoader.swift in Sources */,
+				74831356E2F90AFB6279E288 /* AppViewModel.swift in Sources */,
+				0E20A23E01F6C1F8A1D871A1 /* CSVParser.swift in Sources */,
+				CAB0E354AA07C8D5D0EC5EC2 /* ExcelParser.swift in Sources */,
+				6F6CB592EF3A91E9DA30FBB0 /* IfirmaAPIClient.swift in Sources */,
+				39C3213FDAD870DB5E555D65 /* KontrahenciView.swift in Sources */,
+				520F822AC5AAFD9C1175259B /* LogoFakturaApp.swift in Sources */,
+				4C027443EB801E28B3AA4E87 /* MainView.swift in Sources */,
+				EE2FFC3BCFB25EAAEB404D8F /* PatientAddress.swift in Sources */,
+				F87C52D61D199EE4A629B70D /* PatientChecklistView.swift in Sources */,
+				33F1089B5CE3B3E6F1E129C5 /* Rachunek.swift in Sources */,
+				9BC55E2AAF9527DBE4124F60 /* RachunekBuilder.swift in Sources */,
+				F767F03691F52420EF052B3D /* RachunkiTableView.swift in Sources */,
+				7F09A3DB727F048B9FCFF17E /* SettingsView.swift in Sources */,
+				324A96DD7E681659090A745D /* Visit.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1009EFFF80EBA349CE36F22D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ALLOW_ENTITLEMENTS_MODIFICATION = YES;
+				CODE_SIGN_ENTITLEMENTS = LogoFaktura/LogoFaktura.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = LogoFaktura;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.logofaktura.LogoFaktura;
+				PRODUCT_NAME = LogoFaktura;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+		8BF4378DC4499E59F8DF4434 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A2ECABDE066FEDEC528EC7F7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ALLOW_ENTITLEMENTS_MODIFICATION = YES;
+				CODE_SIGN_ENTITLEMENTS = LogoFaktura/LogoFaktura.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = LogoFaktura;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.business";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.logofaktura.LogoFaktura;
+				PRODUCT_NAME = LogoFaktura;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		A565DAF1F486D7F2B9ED6219 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 13.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3DD91848F8CF857D2C4B163F /* Build configuration list for PBXProject "LogoFaktura" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A565DAF1F486D7F2B9ED6219 /* Debug */,
+				8BF4378DC4499E59F8DF4434 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		919A4EDE3D9DEC8611CCFE2B /* Build configuration list for PBXNativeTarget "LogoFaktura" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1009EFFF80EBA349CE36F22D /* Debug */,
+				A2ECABDE066FEDEC528EC7F7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		717FBC4C9C62975E2758AB41 /* XCRemoteSwiftPackageReference "CoreXLSX" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/CoreOffice/CoreXLSX.git";
+			requirement = {
+				kind = upToNextMinorVersion;
+				minimumVersion = 0.14.1;
+			};
+		};
+		94CA869D21D0D1A74947E97C /* XCRemoteSwiftPackageReference "SwiftCSV" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/swiftcsv/SwiftCSV.git";
+			requirement = {
+				kind = upToNextMinorVersion;
+				minimumVersion = 0.10.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D3F86AE238468B45603CE00B /* SwiftCSV */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 94CA869D21D0D1A74947E97C /* XCRemoteSwiftPackageReference "SwiftCSV" */;
+			productName = SwiftCSV;
+		};
+		D7A4F7CD2C090986F8C0BAC5 /* CoreXLSX */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 717FBC4C9C62975E2758AB41 /* XCRemoteSwiftPackageReference "CoreXLSX" */;
+			productName = CoreXLSX;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = ECAEFD8872F5692A65AE6113 /* Project object */;
+}

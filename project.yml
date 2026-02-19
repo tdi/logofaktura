@@ -1,0 +1,43 @@
+name: LogoFaktura
+options:
+  bundleIdPrefix: com.logofaktura
+  deploymentTarget:
+    macOS: "13.0"
+  xcodeVersion: "16.0"
+  generateEmptyDirectories: false
+packages:
+  CoreXLSX:
+    url: https://github.com/CoreOffice/CoreXLSX.git
+    minorVersion: 0.14.1
+  SwiftCSV:
+    url: https://github.com/swiftcsv/SwiftCSV.git
+    minorVersion: 0.10.0
+targets:
+  LogoFaktura:
+    type: application
+    platform: macOS
+    sources:
+      - path: LogoFaktura/Sources
+    resources:
+      - path: LogoFaktura/Assets.xcassets
+      - path: LogoFaktura/Sources/Resources/appicon.png
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.logofaktura.LogoFaktura
+        PRODUCT_NAME: LogoFaktura
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: "1"
+        INFOPLIST_KEY_CFBundleDisplayName: LogoFaktura
+        INFOPLIST_KEY_LSApplicationCategoryType: "public.app-category.business"
+        GENERATE_INFOPLIST_FILE: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SWIFT_VERSION: "5.9"
+        MACOSX_DEPLOYMENT_TARGET: "13.0"
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGN_STYLE: Manual
+        ENABLE_HARDENED_RUNTIME: YES
+        CODE_SIGN_ENTITLEMENTS: LogoFaktura/LogoFaktura.entitlements
+        CODE_SIGN_ALLOW_ENTITLEMENTS_MODIFICATION: YES
+    dependencies:
+      - package: CoreXLSX
+      - package: SwiftCSV
