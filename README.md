@@ -4,6 +4,8 @@
 
 Aplikacja macOS do generowania i wysylania rachunkow do [ifirma.pl](https://www.ifirma.pl) na podstawie danych wizyt pacjentow importowanych z plikow CSV lub XLSX.
 
+![Zrzut ekranu](docs/screenshot.png)
+
 ## Funkcje
 
 - Import danych wizyt pacjentow z arkuszy CSV lub XLSX
