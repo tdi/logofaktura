@@ -17,3 +17,7 @@ LogoFaktura.xcodeproj/xcuserdata/
 LogoFaktura.xcodeproj/project.xcworkspace/xcuserdata/
 *.xcuserstate
 Package.resolved
+
+# Stray / untracked assets
+Media.xcassets/
+LogoFaktura/Sources/Resources/2s.png
